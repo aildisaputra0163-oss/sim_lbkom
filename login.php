@@ -6,7 +6,7 @@ header("Location: home.php");
 }
 ?>
 
-<!DOCTYPE html>
+<!DOCTYPE html>pak panggah
 <html>
 <head>
 
