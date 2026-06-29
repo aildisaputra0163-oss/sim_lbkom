@@ -4,10 +4,7 @@ $host = "localhost";
 $user = "root";
 $pass = "";
 $db   = "slebew";
-
 $conn = mysqli_connect($host, $user, $pass, $db);
-
 if (!$conn) {
-    die("Koneksi gagal: " . mysqli_connect_error());
+    die("Koneksi gagal");
 }
-?>
